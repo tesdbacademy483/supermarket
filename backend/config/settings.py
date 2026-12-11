@@ -31,7 +31,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # }
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = os.getenv('DJANGO_SECRET_KEY', '0y2t8v-tfmm53#3p3+wj%5k%the4@wttp(*q8*$t^aaoi9%2j7')
+SECRET_KEY = os.getenv('DJANGO_SECRET_KEY')
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.getenv('DJANGO_DEBUG', 'True').lower() in ('1', 'true', 'yes')
@@ -217,3 +217,5 @@ LOGGING = {
     "handlers": {"console": {"class": "logging.StreamHandler"}},
     "loggers": {"django.request": {"handlers": ["console"], "level": "ERROR"}},
 }
+
+API_KEY='dp_ZGhDIeMDye4NsDzfK6TlwHaFlSNkP5qSti-G1rbJyyY'
